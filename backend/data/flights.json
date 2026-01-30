@@ -1,0 +1,40 @@
+[
+  {
+    "id": "FL-UMBRA-01",
+    "airline": "British Airways",
+    "flight_number": "BA-143",
+    "departure": {
+      "city": "Delhi",
+      "code": "DEL",
+      "time": "2024-12-12T02:00:00"
+    },
+    "arrival": {
+      "city": "London",
+      "code": "LHR",
+      "time": "2024-12-12T07:30:00"
+    },
+    "price": 850,
+    "co2_emissions": 320,
+    "shadow_hold_available": true,
+    "shadow_hold_expiration_minutes": 45
+  },
+  {
+    "id": "FL-UMBRA-02",
+    "airline": "Emirates",
+    "flight_number": "EK-501",
+    "departure": {
+      "city": "Delhi",
+      "code": "DEL",
+      "time": "2024-12-12T04:00:00"
+    },
+    "arrival": {
+      "city": "Dubai",
+      "code": "DXB",
+      "time": "2024-12-12T06:30:00"
+    },
+    "price": 450,
+    "co2_emissions": 180,
+    "shadow_hold_available": true,
+    "shadow_hold_expiration_minutes": 20
+  }
+]

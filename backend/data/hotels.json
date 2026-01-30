@@ -1,0 +1,24 @@
+[
+  {
+    "id": "HT-CONT-01",
+    "name": "Atlantis The Royal",
+    "location": "Palm Jumeirah, Dubai",
+    "price": 850,
+    "rating": 5,
+    "check_in_time": "15:00",
+    "commission_rate": 0.12,
+    "amenities": ["Private Beach", "Aquaventure Access"],
+    "coordinates": {"lat": 25.1304, "lng": 55.1171}
+  },
+  {
+    "id": "HT-CONT-02",
+    "name": "Rove Downtown",
+    "location": "Downtown Dubai",
+    "price": 150,
+    "rating": 4,
+    "check_in_time": "14:00",
+    "commission_rate": 0.08,
+    "amenities": ["City View", "Gaming Room"],
+    "coordinates": {"lat": 25.2018, "lng": 55.2787}
+  }
+]
